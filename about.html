@@ -10,7 +10,7 @@
 </head>
 <body>
     <header>
-        <h1>About/Contact</h1>
+        <h1>About &amp; Contact</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="projects.html">Projects</a>
@@ -19,26 +19,104 @@
     </header>
 
     <main>
-        <section>
+
+    <section class="projects-introduction">
+        <h2>Get to Know Me</h2>
+        <p>IT student, aspiring developer, and future
+            cybersecurity professional.</p>
+    </section>
+
+    <div class="about-grid">
+
+        <section class="about-card">
+            <span class="project-category">My Background</span>
+
             <h2>About Me</h2>
-            <p>I'm an Information Technology student with an interest in web development and cybersecurity. I'm currently learning HTML, CSS, and how to build responsive websites. My goal is to continue developing my technical skills and eventually pursue a career in information security.</p>
+
+            <p>I'm an Information Technology student with
+                an interest in web development, cybersecurity,
+                and problem-solving.</p>
+
+            <p>I enjoy learning new technologies and applying
+                what I learn to practical, hands-on projects.
+                I'm always looking for opportunities to expand
+                my knowledge and challenge myself.</p>
+
+            <hr>
+
+            <h3>Education</h3>
+            <strong>Associate Degree in Information Technology</strong>
+            <p>Currently pursuing</p>
+
         </section>
 
-        <section>
-            <h2>Skills</h2>
-            <h3>What I'm Learning</h3>
-            <p>I'm developing skills in HTML, CSS, responsive web design, and Visual Studio Code. I'm also learning how to use GitHub to manage my projects and practicing problem-solving through my Information Technology coursework.</p>
+        <section class="about-card">
+            <span class="project-category">Looking Ahead</span>
+
+            <h2>My Career Goals</h2>
+
+            <div class="career-item">
+                <h3>Web Development</h3>
+                <p>Creating accessible, responsive, and
+                    functional websites.</p>
+            </div>
+
+            <div class="career-item">
+                <h3>Information Security</h3>
+                <p>Developing the skills needed to protect
+                    information and digital systems.</p>
+            </div>
+
+            <div class="career-item">
+                <h3>Information Technology</h3>
+                <p>Building experience in technical
+                    problem-solving and technology solutions.</p>
+            </div>
+
         </section>
 
-        <section>
-            <h2>Contact</h2>
-            <p>I'm open to connecting with others in the technology field. You can explore my projects and follow my progress as I continue learning web development.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <section class="connect-card">
+
+            <h2>Let's Connect</h2>
+
+            <p>I'm open to professional connections,
+                learning opportunities, and future
+                collaborations.</p>
+
+            <h3>Find Me Online</h3>
+
+            <a href="https://github.com/charityhatcher"
+               class="connect-link">
+                GitHub Profile
+            </a>
+
+            <a href="projects.html" class="connect-link">
+                Explore My Projects
+            </a>
+
+            <h3>Currently Interested In</h3>
+
+            <div class="connect-tags">
+                <span>Web Development</span>
+                <span>Cybersecurity</span>
+                <span>IT Opportunities</span>
+            </div>
+
         </section>
 
-        <section>
+        <section class="contact-card">
+
             <h2>Send Me a Message</h2>
 
+            <p>Have a question or want to connect?
+                Feel free to explore my contact form.</p>
+
             <form id="contact-form" novalidate>
+
                 <fieldset>
                     <legend>Contact Information</legend>
 
@@ -61,13 +139,27 @@
                     <textarea id="message" name="message"
                               required aria-describedby="message-error"></textarea>
                     <p id="message-error" class="error"></p>
+
                 </fieldset>
 
                 <button type="submit">Send Message</button>
-                <p id="form-status" role="status" aria-live="polite"></p>
+
+                <p id="form-status" role="status"
+                   aria-live="polite"></p>
+
             </form>
+
+            <p class="form-note">
+                This form currently demonstrates
+                JavaScript form validation.
+                Messages are not transmitted.
+            </p>
+
         </section>
-    </main>
+
+    </div>
+
+</main>
 
     <footer>
         <p>&copy; 2026 Charity Hatcher</p>

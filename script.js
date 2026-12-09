@@ -76,3 +76,85 @@ if (form) {
         });
     });
 }
+// Interactive Storefront Demo
+
+const nookDemo = document.querySelector("#nook-demo");
+
+if (nookDemo) {
+
+    const demoProducts = [
+        { price: 8, stock: 5, quantity: 0 },
+        { price: 12, stock: 3, quantity: 0 }
+    ];
+
+    function updateDemo() {
+
+        let total = 0;
+
+        demoProducts.forEach(function(product, index) {
+
+            const available = product.stock - product.quantity;
+
+            document.getElementById("stock-" + index)
+                .textContent = available;
+
+            document.getElementById("quantity-" + index)
+                .textContent = product.quantity;
+
+            document.getElementById("add-" + index)
+                .disabled = available === 0;
+
+            document.getElementById("increase-" + index)
+                .disabled = available === 0;
+
+            document.getElementById("remove-" + index)
+                .disabled = product.quantity === 0;
+
+            total += product.price * product.quantity;
+        });
+
+        document.getElementById("demo-total")
+            .textContent = total.toFixed(2);
+    }
+
+    function changeQuantity(index, amount) {
+
+        const product = demoProducts[index];
+        const newQuantity = product.quantity + amount;
+
+        if (newQuantity >= 0 && newQuantity <= product.stock) {
+            product.quantity = newQuantity;
+            updateDemo();
+        }
+    }
+
+    demoProducts.forEach(function(product, index) {
+
+        document.getElementById("add-" + index)
+            .addEventListener("click", function() {
+                changeQuantity(index, 1);
+            });
+
+        document.getElementById("increase-" + index)
+            .addEventListener("click", function() {
+                changeQuantity(index, 1);
+            });
+
+        document.getElementById("remove-" + index)
+            .addEventListener("click", function() {
+                changeQuantity(index, -1);
+            });
+    });
+
+    document.getElementById("reset-demo")
+        .addEventListener("click", function() {
+
+            demoProducts.forEach(function(product) {
+                product.quantity = 0;
+            });
+
+            updateDemo();
+        });
+
+    updateDemo();
+}

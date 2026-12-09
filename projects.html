@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Charity's Portfolio</title>
      <link rel="stylesheet" href="style.css">
+     <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -16,16 +17,146 @@
         </nav>
     </header>
     <main>
-        <section>
-            <h2>Project 1</h2>
-            <h3>Responsive Web Design</h3>
-            <p>This project focuses on using HTML and CSS to create a website that adjusts to desktop, tablet, and mobile screen sizes. I practiced organizing content, styling page elements, and improving layouts for different devices.</p>
-        </section>
-        <section>
-            <h2>Project 2</h2>
-            <h3>Personal Portfolio Website</h3>
-            <p>I'm creating a personal portfolio website using HTML and CSS. It includes a home page, a projects page, and an about/contact page. I'm learning how to connect multiple pages, use a shared stylesheet, and create a consistent design throughout the website.</p>
-        </section>
+        <section class="projects-introduction">
+    <h2>Explore My Work</h2>
+    <p>A collection of my technical projects,
+        experiments, and hands-on learning experiences.</p>
+</section>
+
+<div class="portfolio-grid">
+
+    <article class="gallery-card">
+        <span class="project-category">Web Development</span>
+        <h2>Interactive E-Commerce Storefront</h2>
+        <p>A functional storefront demonstration with
+            shopping cart calculations and inventory controls.</p>
+
+        <div class="skill-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+
+        <a href="#nook-demo" class="project-button">
+            Try Interactive Demo
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <span class="project-category">Web Design</span>
+        <h2>Personal Portfolio</h2>
+        <p>A responsive, accessible website showcasing
+            my technical skills and projects.</p>
+
+        <div class="skill-tags">
+            <span>CSS Grid</span>
+            <span>Flexbox</span>
+            <span>Media Queries</span>
+            <span>Accessibility</span>
+        </div>
+
+        <a href="index.html" class="project-button">
+            View Website
+        </a>
+    </article>
+
+    <article class="gallery-card">
+        <span class="project-category">Data Analysis</span>
+        <h2>The Daily Grind</h2>
+        <p>A financial decision support system that
+            calculates expenses, profits, and break-even points.</p>
+
+        <div class="skill-tags">
+            <span>Excel</span>
+            <span>Goal Seek</span>
+            <span>Financial Modeling</span>
+        </div>
+    </article>
+
+    <article class="gallery-card">
+        <span class="project-category">Data Visualization</span>
+        <h2>Executive Dashboard</h2>
+        <p>A spreadsheet dashboard that communicates
+            important information through charts and summaries.</p>
+
+        <div class="skill-tags">
+            <span>Excel</span>
+            <span>Charts</span>
+            <span>Data Analysis</span>
+        </div>
+    </article>
+
+</div>
+        <section id="nook-demo">
+
+    <h2>Interactive Storefront Demo</h2>
+
+    <p>This demonstration showcases the shopping cart
+        and inventory features of an e-commerce
+        website I am currently developing.</p>
+
+    <p class="demo-notice">
+        Portfolio demonstration only. All products
+        are fictional and no payments are collected.
+    </p>
+
+    <div class="demo-grid">
+
+        <article class="project-card">
+            <h3>Notebook</h3>
+            <p>$8.00</p>
+            <p>Available: <span id="stock-0">5</span></p>
+
+            <button type="button" id="add-0">
+                Add to Cart
+            </button>
+        </article>
+
+        <article class="project-card">
+            <h3>Canvas Tote</h3>
+            <p>$12.00</p>
+            <p>Available: <span id="stock-1">3</span></p>
+
+            <button type="button" id="add-1">
+                Add to Cart
+            </button>
+        </article>
+
+    </div>
+
+    <div class="demo-cart">
+
+        <h3>Shopping Cart</h3>
+
+        <div class="cart-row">
+            <span>Notebook</span>
+            <button type="button" id="remove-0"
+                aria-label="Remove notebook">−</button>
+            <span id="quantity-0">0</span>
+            <button type="button" id="increase-0"
+                aria-label="Add notebook">+</button>
+        </div>
+
+        <div class="cart-row">
+            <span>Canvas Tote</span>
+            <button type="button" id="remove-1"
+                aria-label="Remove canvas tote">−</button>
+            <span id="quantity-1">0</span>
+            <button type="button" id="increase-1"
+                aria-label="Add canvas tote">+</button>
+        </div>
+
+        <h3 aria-live="polite">
+            Total: $<span id="demo-total">0.00</span>
+        </h3>
+
+        <button type="button" id="reset-demo">
+            Reset Demo
+        </button>
+
+    </div>
+
+</section>
     </main>
     <footer>
         <p>&copy; 2026 Charity Hatcher</p>
