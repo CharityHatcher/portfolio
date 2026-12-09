@@ -132,7 +132,15 @@ The Home page had one redundant link alert involving the About/Contact page. I r
 - Used a live region to announce shopping cart total updates.
 - Included reduced-motion styling for project card animations.
 
-Final accessibility testing will be completed after the latest website updates are published.
+### Final Portfolio Accessibility Testing
+
+After redesigning and publishing my portfolio, I tested all three pages again using the WAVE accessibility evaluation tool.
+
+- Home: AIM Score of 10/10.
+- Projects: AIM Score of 10/10.
+- About/Contact: AIM Score of 10/10.
+
+All three pages maintained an AIM Score of 10 out of 10 after the responsive design improvements and additional JavaScript features.
 
 ## Color Contrast
 
